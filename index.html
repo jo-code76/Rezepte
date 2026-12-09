@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rezepte</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#060a08" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Rezepte">
+<meta name="format-detection" content="telephone=no">
+<style>
+/*
+VOICE: ruhig und sachlich wie eine gut sortierte Küchenschublade, iOS-nativ.
+IDEA: Emaille-Geschirr – weiß mit dunkelgrünem Rand; die Liste als Rezeptkartei mit Registerreitern.
+PICTURE: die Liste selbst; auf der Rezeptseite ein dunkelgrünes Emailleschild mit Name, Zeit und Ergebnis.
+COLOUR and TYPE: Emaille-Weiß, Dunkelgrün, Tinte; Tomatenrot nur für Favoriten. SF Pro Rounded für Titel, SF Pro für Text.
+LAYOUT: eine linksbündige Spalte bis 40rem, große Titel, Haarlinien, Mengen in einer rechtsbündigen Spalte.
+*/
+:root{--bg:#fff;--surface:#eff3f0;--raised:#fff;--ink:#13201a;--muted:#5d6a63;--faint:#87958d;--line:#e1e8e3;--cobalt:#1d6a43;--enamel:#1d6a43;--tint:rgba(29,106,67,.09);--on:#fff;--tomato:#e2412b;--shade:rgba(19,32,26,.16);
+--round:ui-rounded,"SF Pro Rounded","Nunito",system-ui,-apple-system,sans-serif;--text:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060a08;--surface:#16211b;--raised:#25352c;--ink:#ecf2ee;--muted:#98a89f;--faint:#5a6b61;--line:#202d26;--cobalt:#7fd0a1;--enamel:#1e5e3d;--tint:rgba(127,208,161,.13);--on:#060a08;--tomato:#ff6b57;--shade:rgba(0,0,0,.45);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#060a08;--surface:#16211b;--raised:#25352c;--ink:#ecf2ee;--muted:#98a89f;--faint:#5a6b61;--line:#202d26;--cobalt:#7fd0a1;--enamel:#1e5e3d;--tint:rgba(127,208,161,.13);--on:#060a08;--tomato:#ff6b57;--shade:rgba(0,0,0,.45);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:17px;font:-apple-system-body;font-family:var(--text);line-height:1.45;-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip;-webkit-tap-highlight-color:transparent;touch-action:manipulation;padding-bottom:calc(3rem + env(safe-area-inset-bottom))}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-user-select:none;user-select:none}
+[hidden]{display:none!important}
+.ic{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:40rem;margin-inline:auto;padding-inline:max(1.1rem,env(safe-area-inset-left)) max(1.1rem,env(safe-area-inset-right))}
+.sb{position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);background:var(--bg);z-index:20}
+:focus-visible{outline:2.5px solid var(--cobalt);outline-offset:2px;border-radius:.5rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Leisten */
+.bar{position:sticky;top:env(safe-area-inset-top);z-index:10;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:saturate(1.8) blur(16px);backdrop-filter:saturate(1.8) blur(16px);transition:box-shadow .2s}
+.bar.stuck{box-shadow:0 1px 0 var(--line)}
+
+/* Liste */
+.lhead{padding-top:calc(env(safe-area-inset-top) + 1.7rem)}
+.big{margin:0;font:800 2rem/1.1 var(--round);letter-spacing:-.01em}
+.sample{margin:.35rem 0 0;color:var(--muted);font-size:.88rem}
+.search{display:flex;align-items:center;gap:.45rem;height:2.6rem;margin-top:.8rem;padding:0 .3rem 0 .7rem;border-radius:.8rem;background:var(--surface);color:var(--muted)}
+.search:focus-within{box-shadow:0 0 0 2px var(--cobalt)}
+.search input{flex:1;height:100%;padding:0;border:0;background:none;outline:0;font-size:max(16px,1rem);color:var(--ink);-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--muted);opacity:1}
+.search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none;display:none}
+.qx{display:grid;place-items:center;width:2.2rem;height:2.2rem;padding:0;border:0;background:none}
+.qx .ic{width:1.15rem;height:1.15rem;padding:.22rem;border-radius:50%;background:var(--faint);stroke:var(--bg);stroke-width:3.2}
+.chips{display:flex;align-items:center;gap:.45rem;overflow-x:auto;scrollbar-width:none;padding:.7rem max(1.1rem,calc(50% - 18.9rem)) .75rem}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:.35rem;height:2.4rem;padding:0 .95rem;border:0;border-radius:99px;background:var(--surface);color:var(--ink);font-size:.88rem;font-weight:600;white-space:nowrap}
+.chip .ic{width:1.05rem;height:1.05rem;color:var(--tomato)}
+.chip[aria-pressed=true]{background:var(--cobalt);color:var(--on)}
+.chip.fc[aria-pressed=true] .ic{color:var(--on);fill:currentColor}
+.sep{flex:none;width:1px;height:1.4rem;margin:0 .1rem;background:var(--line)}
+.tab{display:block;width:fit-content;min-width:2.3rem;margin:1.3rem 0 0;padding:.3rem .7rem .22rem;border-radius:.55rem .55rem 0 0;background:var(--tint);color:var(--cobalt);text-align:center;font:800 .88rem/1.2 var(--round)}
+.group{list-style:none;margin:0;padding:0;border-top:2px solid var(--tint)}
+.group.flat{border-top:0;margin-top:.3rem}
+.row{display:flex;align-items:center;gap:.5rem;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.rowlink{flex:1;display:block;padding:.72rem 0;color:inherit;text-decoration:none;-webkit-touch-callout:none}
+.rowlink:active{opacity:.45}
+.rt{display:block;font-weight:600;line-height:1.3;hyphens:auto;overflow-wrap:break-word}
+.rm{display:flex;flex-wrap:wrap;gap:.15rem .9rem;margin-top:.15rem;color:var(--muted);font-size:.88rem}
+.tm{display:inline-flex;align-items:center;gap:.3rem;white-space:nowrap}
+.tm .ic{width:.95rem;height:.95rem}
+.fav{flex:none;display:grid;place-items:center;width:2.75rem;height:2.75rem;margin-right:-.6rem;padding:0;border:0;background:none;color:var(--faint)}
+.fav .ic{width:1.4rem;height:1.4rem}
+.fav[aria-pressed=true]{color:var(--tomato)}
+.fav[aria-pressed=true] .ic{fill:currentColor}
+.fav.bump .ic{animation:bump .3s ease-out}
+@keyframes bump{40%{transform:scale(1.28)}}
+.empty{padding:2.6rem 0 1rem;color:var(--muted)}
+.empty p{margin:0}
+.empty .et{margin-bottom:.3rem;font:800 1.18rem/1.3 var(--round);color:var(--ink)}
+.link{margin-top:.8rem;padding:.6rem 0;border:0;background:none;color:var(--cobalt);font-weight:600}
+
+/* Rezept */
+.navin{display:grid;grid-template-columns:6.6rem minmax(0,1fr) 6.6rem;align-items:center;min-height:3rem}
+.back{justify-self:start;display:inline-flex;align-items:center;min-height:2.75rem;margin-left:-.5rem;padding:0 .5rem 0 0;border:0;background:none;color:var(--cobalt);font-size:1rem}
+.back .ic{width:1.5rem;height:1.5rem;stroke-width:2.4}
+.navt{text-align:center;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .2s}
+.nav.stuck .navt{opacity:1}
+.acts{justify-self:end;display:flex;align-items:center;margin-right:-.6rem}
+.act{display:grid;place-items:center;width:2.75rem;height:2.75rem;padding:0;border:0;background:none;color:var(--cobalt)}
+.act .ic{width:1.4rem;height:1.4rem}
+.act:active{opacity:.45}
+.nav .fav{margin-right:0;color:var(--cobalt)}
+.toast{position:fixed;left:50%;bottom:calc(1.4rem + env(safe-area-inset-bottom));z-index:30;max-width:calc(100% - 2rem);padding:.65rem 1.1rem;border-radius:99px;background:var(--ink);color:var(--bg);font-size:.88rem;font-weight:600;white-space:nowrap;box-shadow:0 8px 24px -8px var(--shade);opacity:0;transform:translate(-50%,.6rem);transition:opacity .2s,transform .2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.nav .fav[aria-pressed=true]{color:var(--tomato)}
+.sign{position:relative;margin-top:.4rem;padding:1.4rem 1.4rem 1.35rem;border-radius:1.35rem;color:#fff;background:radial-gradient(130% 100% at 0 0,rgba(255,255,255,.17),rgba(255,255,255,0) 55%),var(--enamel);box-shadow:0 16px 30px -20px rgba(14,62,38,.7)}
+.sign::before{content:"";position:absolute;inset:.42rem;border:1.5px solid rgba(255,255,255,.34);border-radius:1rem;pointer-events:none}
+.cat{margin:0;font-size:.88rem;font-weight:600;color:rgba(255,255,255,.82)}
+.rtitle{margin:.2rem 0 0;font:800 2rem/1.08 var(--round);letter-spacing:-.01em;text-wrap:balance;hyphens:auto;overflow-wrap:break-word;outline:0}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.fact{display:inline-flex;align-items:center;gap:.4rem;padding:.38rem .85rem .38rem .65rem;border-radius:1.1rem;background:rgba(255,255,255,.16);font-weight:650;font-variant-numeric:tabular-nums;line-height:1.3}
+.fact .ic{width:1.1rem;height:1.1rem;opacity:.85}
+.sec h2{margin:1.9rem 0 .6rem;font:800 1.18rem/1.2 var(--round)}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:0 0 .4rem;padding:3px;border-radius:.85rem;background:var(--surface)}
+.seg button,.seg input{width:100%;height:2.5rem;padding:0;border:0;border-radius:.65rem;background:none;color:var(--ink);text-align:center;font:700 max(16px,1rem)/1 var(--round)}
+.seg input{outline:0;-webkit-appearance:none;appearance:none}
+.seg input::placeholder{color:var(--muted);font-weight:600;opacity:1}
+.seg [aria-pressed=true],.seg input.on{background:var(--raised);color:var(--cobalt);box-shadow:0 1px 3px var(--shade),0 0 0 .5px var(--shade)}
+.seg input:focus{box-shadow:0 0 0 2px var(--cobalt)}
+.grp{margin:1.15rem 0 0;font-size:1rem;font-weight:700;color:var(--muted)}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(3.4rem,max-content) minmax(0,1fr);column-gap:1rem}
+.items li{grid-column:1/-1;display:grid;grid-template-columns:subgrid;padding:.62rem 0;border-bottom:1px solid var(--line)}
+@supports not (grid-template-columns:subgrid){.items li{grid-template-columns:5.4rem minmax(0,1fr);column-gap:1rem}}
+.items li:last-child{border-bottom:0}
+.qty{text-align:right;white-space:nowrap;color:var(--cobalt);font-variant-numeric:tabular-nums}
+.qty b{font-weight:700}
+.nm{overflow-wrap:break-word;hyphens:auto}
+.x{color:var(--muted)}
+.steps ol{list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 1.05rem 2.3rem;line-height:1.5;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:1.45rem;text-align:right;font:800 1rem/1.5 var(--round);color:var(--cobalt)}
+.q{font-weight:700;color:var(--cobalt);white-space:nowrap}
+.hl{padding:0 .28rem;border-radius:.35rem;background:var(--tint);color:var(--cobalt);font-weight:650;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{margin-top:1.2rem;padding:.9rem 1.05rem 1rem;border-radius:1rem;background:var(--surface)}
+.note h2{margin:0 0 .2rem;font:800 1rem/1.3 var(--round)}
+.note p{margin:0}
+.src{margin:1.4rem 0 0;color:var(--muted);font-size:.88rem}
+.src a{color:var(--cobalt);text-decoration-thickness:1px;text-underline-offset:2px}
+.view.in{animation:push .34s cubic-bezier(.2,.8,.2,1)}
+.pop{animation:pop .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes push{from{transform:translateX(30%);opacity:0}}
+@keyframes pop{from{transform:translateX(-8%);opacity:.3}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.6-4.5-9.3-9.2C1.5 7.3 3.8 4 7.2 4c2.1 0 3.7 1.1 4.8 2.8C13.1 5.1 14.7 4 16.8 4c3.4 0 5.7 3.3 4.5 6.8C19.6 15.5 12 20 12 20Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3.5 11.5h17a8.5 8.5 0 0 1-17 0Z"/><path d="M9.5 4.5c-.8 1 .8 2 0 3.3M14 4.5c-.8 1 .8 2 0 3.3"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3.5v11M8 7.5l4-4 4 4"/><path d="M8.5 10.5H7a1.5 1.5 0 0 0-1.5 1.5v7A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5v-7a1.5 1.5 0 0 0-1.5-1.5h-1.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 4.5 7.5 12l7.5 7.5"/></symbol>
+</svg>
+<div class="sb" aria-hidden="true"></div>
+
+<main id="v-list" class="view">
+  <header class="wrap lhead" id="v-lhead">
+    <h1 class="big">Rezepte</h1>
+    <p class="sample" id="v-sample" hidden></p>
+  </header>
+  <div class="bar" id="v-lbar">
+    <div class="wrap">
+      <div class="search" role="search">
+        <svg class="ic"><use href="#i-search"/></svg>
+        <input id="v-q" type="search" placeholder="Suchen" aria-label="Rezept suchen" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <button class="qx" id="v-qx" type="button" aria-label="Suche löschen" hidden><svg class="ic"><use href="#i-x"/></svg></button>
+      </div>
+    </div>
+    <div class="chips" id="v-chips" role="group" aria-label="Filter"></div>
+  </div>
+  <div class="wrap" id="v-rows"><p class="empty">Rezepte werden geladen …</p></div>
+</main>
+
+<section id="v-detail" class="view" hidden>
+  <div class="bar nav" id="v-dnav">
+    <div class="wrap navin">
+      <button class="back" id="v-back" type="button"><svg class="ic"><use href="#i-back"/></svg>Rezepte</button>
+      <span class="navt" id="v-navt" aria-hidden="true"></span>
+      <div class="acts">
+        <button class="act" id="v-share" type="button" aria-label="Rezept als Text kopieren"><svg class="ic"><use href="#i-share"/></svg></button>
+        <button class="fav" id="v-dfav" type="button" aria-pressed="false" aria-label="Als Favorit markieren"><svg class="ic"><use href="#i-heart"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <article class="wrap" id="v-rec"></article>
+</section>
+<div class="toast" id="v-toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+/* Datenformat recipes.json – ein Array von Rezepten (Reihenfolge egal, die App sortiert):
+   id: ASCII-Slug (eindeutig, bleibt fest – Favoriten hängen daran)
+   title, category (eine aus CATS), time: "45 Min." oder ["…","…"]
+   yield: {q:2, one:"Brot", many:"Brote"} oder Text wie "4–6 Portionen"
+   ingredients: [Zutat, …] oder [{group:"Teig", items:[Zutat, …]}, …]
+     Zutat: {q: Zahl | [von, bis], u: Einheit, n: Name, np: Mehrzahl ohne Einheit (Ei/Eier), x: Zusatz ("weich"), r: eigene Rundungsstufe, ca: true = „ca.“ vor der Menge}
+     ohne q bleibt die Zeile beim Umrechnen unverändert
+   steps: ["…"] oder [{group:"Füllung", items:["…"]}]
+     {250 g} im Text = Menge, die mitgerechnet wird; **…** = Hervorhebung;
+     Temperaturen, Zeiten und Hitzestufen werden automatisch hervorgehoben
+   note: Hinweis, source: {label:"chefkoch.de", url:"https://…"} oder "Handschriftlich", sample: true = Beispielrezept */
+
+/*<scale>*/
+const UNITS=new Map();
+[['mass','g','g'],['mass','kg','kg'],['vol','ml','ml'],['vol','l','l'],['vol','cl','cl'],
+ ['spoon','EL','EL'],['spoon','TL','TL'],
+ ['pinch','Prise','Prisen'],['pinch','Msp.','Msp.'],['pinch','Messerspitze','Messerspitzen'],['pinch','Schuss','Schuss'],['pinch','Spritzer','Spritzer'],['pinch','Tropfen','Tropfen'],['pinch','Handvoll','Handvoll'],
+ ['egg','Ei','Eier'],['egg','Eigelb','Eigelb'],['egg','Eiweiß','Eiweiß'],
+ ['count','Stück','Stück'],['count','Zehe','Zehen'],['count','Dose','Dosen'],['count','Packung','Packungen'],['count','Pck.','Pck.'],['count','Päckchen','Päckchen'],['count','Bund','Bund'],['count','Zweig','Zweige'],['count','Stiel','Stiele'],['count','Scheibe','Scheiben'],['count','Blatt','Blätter'],['count','Becher','Becher'],['count','Tasse','Tassen'],['count','Glas','Gläser'],['count','Knolle','Knollen'],['count','Stange','Stangen'],['count','Kopf','Köpfe'],['count','Würfel','Würfel'],['count','Beutel','Beutel'],['count','Flasche','Flaschen'],['count','Tafel','Tafeln'],['count','Rolle','Rollen'],['count','Kugel','Kugeln'],['count','cm','cm']
+].forEach(([kind,one,many])=>{const u={kind,one,many};UNITS.set(one.toLowerCase(),u);UNITS.set(many.toLowerCase(),u)});
+const EGG=/^(eier|eigelb|eiweiß|eiklar|ei)(?![a-zäöüß])/i;
+const FRAC={'¼':.25,'½':.5,'¾':.75,'⅓':1/3,'⅔':2/3,'⅛':.125};
+const FR=[[.125,'⅛'],[.25,'¼'],[1/3,'⅓'],[.5,'½'],[2/3,'⅔'],[.75,'¾']];
+const NUM='(?:\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:[.,]\\d+)?(?:\\s*[¼½¾⅓⅔⅛])?|[¼½¾⅓⅔⅛])';
+const QRE=new RegExp('^\\s*('+NUM+')(?:\\s*[–-]\\s*('+NUM+'))?\\s*(.*)$');
+function toNum(x){
+  if(typeof x==='number')return x;
+  const s=String(x??'').trim().replace(',','.');let m;
+  if((m=s.match(/^(\d+(?:\.\d+)?)?\s*([¼½¾⅓⅔⅛])$/)))return (m[1]?+m[1]:0)+FRAC[m[2]];
+  if((m=s.match(/^(?:(\d+)\s+)?(\d+)\/(\d+)$/))&&+m[3])return (m[1]?+m[1]:0)+m[2]/m[3];
+  return /^\d+(\.\d+)?$/.test(s)?+s:NaN;
+}
+const fix=v=>Math.round(v*1e6)/1e6;
+const snap=(v,s)=>fix(Math.round(fix(v/s))*s);
+const isMult=(v,s)=>Math.abs(v/s-Math.round(v/s))<1e-6;
+function niceMetric(v){
+  if(v<10)return Math.max(.5,snap(v,.5));
+  if(isMult(v,v>=100?5:1))return v;
+  return snap(v,[100,50,10,5,1].find(s=>s<=v*.1)||1);
+}
+function niceBig(v){return isMult(v,50)?v:snap(v,v>=5000?500:100)}
+function niceCount(v,kind){
+  if(kind==='egg'||kind==='pinch')return Math.max(1,Math.round(v));
+  if(kind==='spoon')return Math.max(.25,snap(v,v<4?.25:v<10?.5:1));
+  return Math.max(.5,snap(v,v<5?.5:1));
+}
+function unitInfo(u,n){
+  if(u)return UNITS.get(String(u).toLowerCase())||{kind:'count',one:u,many:u};
+  return {kind:EGG.test(n||'')?'egg':'count',one:'',many:''};
+}
+const fmtDec=v=>String(Math.round(v*100)/100).replace('.',',');
+function fmtFrac(v){
+  const w=Math.round(v);if(Math.abs(v-w)<.02)return String(w);
+  const i=Math.floor(v),hit=FR.find(([x])=>Math.abs(v-i-x)<.02);
+  return hit?(i?i:'')+hit[1]:fmtDec(v);
+}
+function scaleQty(q,u,n,f,step){
+  let vals=(Array.isArray(q)?q:[q]).map(toNum);
+  if(!vals.length||vals.some(v=>!(v>0)))return null;
+  let info=unitInfo(u,n),unit=u?String(u):'';
+  const kind=info.kind;
+  vals=vals.map(v=>v*f);
+  if(f!==1){
+    if(step)vals=vals.map(v=>Math.max(step,snap(v,step)));
+    else if(kind==='mass'||kind==='vol'){
+      const lu=unit.toLowerCase();
+      if(lu==='kg'||lu==='l'){
+        const base=vals.map(v=>v*1000);
+        if(Math.max(...base)>=1000)vals=base.map(v=>niceBig(v)/1000);
+        else{vals=base.map(niceMetric);unit=lu==='kg'?'g':'ml';info=UNITS.get(unit)}
+      }else vals=vals.map(niceMetric);
+    }else vals=vals.map(v=>niceCount(v,kind));
+  }
+  if(vals.length>1&&Math.abs(vals[0]-vals[1])<1e-9)vals=[vals[0]];
+  const plural=Math.max(...vals)>1,metric=kind==='mass'||kind==='vol';
+  const num=vals.map(v=>metric?fmtDec(v):fmtFrac(v)).join('–');
+  const known=UNITS.has(unit.toLowerCase());
+  return {num,unit:known?(plural?info.many:info.one):unit,plural};
+}
+function parseQty(s){
+  const m=String(s).match(QRE);if(!m)return null;
+  const q=m[2]?[toNum(m[1]),toNum(m[2])]:[toNum(m[1])];
+  let rest=m[3].trim(),u='',tail='';
+  if(rest){const sp=rest.indexOf(' '),first=sp<0?rest:rest.slice(0,sp);
+    if(UNITS.has(first.toLowerCase())){u=first;tail=sp<0?'':rest.slice(sp)}else u=rest}
+  return {q,u,tail};
+}
+function scaleText(s,f){
+  const p=parseQty(s);if(!p)return s;
+  const r=scaleQty(p.q,p.u,'',f);if(!r)return s;
+  return r.num+(r.unit?' '+r.unit:'')+p.tail;
+}
+function scaleYield(y,f){
+  if(!y)return '';
+  if(typeof y==='object'){
+    const q=toNum(y.q);if(!(q>0))return y.one||'';
+    const v=f===1?q:niceCount(q*f,'count');
+    return fmtFrac(v)+' '+(v>1?(y.many||y.one||''):(y.one||'')).trim();
+  }
+  return f===1?String(y):scaleText(String(y),f);
+}
+function parseFactor(s){
+  const v=toNum(String(s).replace(/[x×*\s]+$/i,'').replace(/^[x×*\s]+/i,''));
+  return v>=.05&&v<=50?v:null;
+}
+/*</scale>*/
+
+const CATS=["Vorspeise","Hauptgericht","Suppe/Eintopf","Salat","Beilage","Dessert","Kuchen/Gebäck","Brot","Sauce/Dip","Getränk"];
+const FAV_KEY='rezepte.favoriten.v1',CACHE_KEY='rezepte.daten.v1',VIEW_KEY='rezepte.ansicht.v1';
+const mkStore=n=>({get(k,d){try{const v=window[n].getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{window[n].setItem(k,JSON.stringify(v))}catch(e){}}});
+const ls=mkStore('localStorage'),ss=mkStore('sessionStorage');
+const $=id=>document.getElementById(id);
+const listV=$('v-list'),detV=$('v-detail'),rowsEl=$('v-rows'),chipsEl=$('v-chips'),qIn=$('v-q'),qX=$('v-qx'),sampleEl=$('v-sample'),lhead=$('v-lhead'),lbar=$('v-lbar'),dnav=$('v-dnav'),navT=$('v-navt'),dFav=$('v-dfav'),recEl=$('v-rec');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ß/g,'ss');
+const coll=new Intl.Collator('de',{sensitivity:'base',numeric:true});
+const icon=n=>`<svg class="ic"><use href="#i-${n}"/></svg>`;
+const letter=t=>{const c=norm(t).charAt(0).toUpperCase();return /[A-Z]/.test(c)?c:'#'};
+
+let recipes=[],byId=new Map(),lastJSON='';
+const favs=new Set(ls.get(FAV_KEY,[]));
+const state={q:'',cat:null,fav:false,cur:null,f:1,custom:false,listY:0,last:null};
+try{history.scrollRestoration='manual'}catch(e){}
+
+/* Liste */
+function renderChips(){
+  const present=CATS.filter(c=>recipes.some(r=>r.category===c));
+  recipes.forEach(r=>{if(r.category&&!present.includes(r.category))present.push(r.category)});
+  if(state.cat&&!present.includes(state.cat))state.cat=null;
+  chipsEl.innerHTML=`<button class="chip fc" type="button" data-k="fav" aria-pressed="${state.fav}">${icon('heart')}Favoriten</button><span class="sep" aria-hidden="true"></span><button class="chip" type="button" data-k="" aria-pressed="${!state.cat}">Alle</button>`+present.map(c=>`<button class="chip" type="button" data-k="${esc(c)}" aria-pressed="${state.cat===c}">${esc(c)}</button>`).join('');
+}
+const rowHTML=r=>{
+  const cat=r.category&&!state.cat?`<span>${esc(r.category)}</span>`:'';
+  const tm=r._t?`<span class="tm">${icon('clock')}${esc(r._t)}</span>`:'';
+  return `<li class="row"><a class="rowlink" href="#${encodeURIComponent(r.id)}" data-id="${esc(r.id)}"><span class="rt">${esc(r.title)}</span>${cat||tm?`<span class="rm">${cat}${tm}</span>`:''}</a><button class="fav" type="button" data-id="${esc(r.id)}" aria-pressed="${favs.has(r.id)}" aria-label="${esc(r.title)} als Favorit">${icon('heart')}</button></li>`;
+};
+const emptyHTML=(t,p,btn)=>`<div class="empty"><p class="et">${t}</p><p>${p}</p>${btn?`<button class="link" type="button" data-reset>${btn}</button>`:''}</div>`;
+function renderRows(){
+  if(!recipes.length){rowsEl.innerHTML=emptyHTML('Noch keine Rezepte','Neue Rezepte kommen über den Chat mit Claude dazu.');return}
+  const terms=norm(state.q).split(/\s+/).filter(Boolean);
+  const hits=recipes.filter(r=>(!state.fav||favs.has(r.id))&&(!state.cat||r.category===state.cat)&&terms.every(t=>r._n.includes(t)));
+  const filtered=state.fav||state.cat;
+  if(!hits.length){
+    if(state.fav&&!terms.length&&!recipes.some(r=>favs.has(r.id)))rowsEl.innerHTML=emptyHTML('Noch keine Favoriten','Tippe auf das Herz neben einem Rezept, um es hier zu sammeln.');
+    else if(terms.length)rowsEl.innerHTML=emptyHTML('Nichts gefunden',`Kein Rezeptname enthält „${esc(state.q.trim())}“${filtered?' in diesem Filter':''}.`,filtered?'In allen Rezepten suchen':'');
+    else rowsEl.innerHTML=emptyHTML('Nichts gefunden','In diesem Filter gibt es noch keine Rezepte.','Alle Rezepte zeigen');
+    return;
+  }
+  if(terms.length){rowsEl.innerHTML=`<ul class="group flat">${hits.map(rowHTML).join('')}</ul>`;return}
+  let html='',cur=null;
+  for(const r of hits){if(r._l!==cur){if(cur!==null)html+='</ul>';cur=r._l;html+=`<h2 class="tab">${esc(cur)}</h2><ul class="group">`}html+=rowHTML(r)}
+  rowsEl.innerHTML=html+'</ul>';
+}
+function resetFilters(keepQuery){
+  state.fav=false;state.cat=null;
+  if(!keepQuery){state.q='';qIn.value='';qX.hidden=true}
+  renderChips();renderRows();
+}
+function toggleFav(id,btn){
+  if(favs.has(id))favs.delete(id);else favs.add(id);
+  ls.set(FAV_KEY,[...favs]);
+  const on=favs.has(id);
+  document.querySelectorAll('.fav[data-id]').forEach(b=>{if(b.dataset.id===id)b.setAttribute('aria-pressed',on)});
+  if(state.cur&&state.cur.id===id)dFav.setAttribute('aria-pressed',on);
+  if(btn){btn.classList.remove('bump');void btn.offsetWidth;btn.classList.add('bump')}
+  if(state.fav&&!on&&detV.hidden)renderRows();
+}
+
+/* Rezept */
+const groupsOf=a=>!Array.isArray(a)||!a.length?[]:a.some(g=>g&&Array.isArray(g.items))?a.filter(g=>g&&Array.isArray(g.items)):[{items:a}];
+const HL=/((?:ca\.\s)?\d+(?:[,.]\d+)?(?:\s?[–-]\s?\d+(?:[,.]\d+)?)?\s?(?:°C|°|Grad)(?:\s(?:Ober-\/Unterhitze|Umluft|Heißluft|O\/U))?|(?:ca\.\s)?\d+(?:[,.]\d+)?(?:\s?[–-]\s?\d+(?:[,.]\d+)?)?\s?(?:Min\.|Minuten|Minute|Std\.|Stunden|Stunde|Sek\.|Sekunden|Tage|Tag)(?![a-zäöüß])|Stufe\s\d+(?:\s?[–-]\s?\d+)?|(?:schwache|mittlere|mittelhohe|hohe|starke|niedrige|kleine)[rn]?\s(?:Hitze|Flamme|Stufe))/g;
+function stepHTML(t,f){
+  return String(t??'').split(/(\{[^{}]+\}|\*\*[^*]+\*\*)/).map(p=>{
+    if(/^\{[^{}]+\}$/.test(p))return `<b class="q">${esc(scaleText(p.slice(1,-1),f))}</b>`;
+    if(/^\*\*[^*]+\*\*$/.test(p))return `<b class="hl">${esc(p.slice(2,-2)).replace(/(\d|ca\.) /g,'$1\u00a0').replace(/\//g,'/\u200b')}</b>`;
+    return esc(p).replace(HL,m=>`<b class="hl">${m.replace(/ /g,'\u00a0')}</b>`);
+  }).join('');
+}
+function itemHTML(it,f){
+  if(typeof it==='string')it={n:it};
+  const has=it.q!=null&&it.q!=='';
+  const s=has?scaleQty(it.q,it.u,it.n,f,it.r):null;
+  const name=s&&s.plural&&it.np?it.np:(it.n||'');
+  const qty=(it.ca&&(s||has)?'ca. ':'')+(s?`<b>${esc(s.num)}</b>${s.unit?' '+esc(s.unit):''}`:has?`<b>${esc(it.q)}</b>${it.u?' '+esc(it.u):''}`:'');
+  return `<li><span class="qty">${qty}</span><span class="nm">${esc(name)}${it.x?`<span class="x">, ${esc(it.x)}</span>`:''}</span></li>`;
+}
+function srcHTML(r){
+  if(r.sample)return '<p class="src">Beispielrezept</p>';
+  const s=r.source;if(!s)return '';
+  const o=typeof s==='string'?{label:s}:s;
+  const url=/^https:\/\//i.test(o.url||'')?o.url:'';
+  let label=o.label||'';
+  if(!label&&url){try{label=new URL(url).hostname.replace(/^www\./,'')}catch(e){}}
+  if(!label)return '';
+  return `<p class="src">Quelle: ${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`:esc(label)}</p>`;
+}
+function renderDetail(r){
+  const times=[].concat(r.time||[]).filter(Boolean);
+  const ings=groupsOf(r.ingredients),steps=groupsOf(r.steps);
+  const scalable=!!r.yield||ings.some(g=>g.items.some(i=>i&&i.q!=null&&i.q!==''))||steps.some(g=>g.items.some(s=>/\{[^{}]+\}/.test(s)));
+  recEl.innerHTML=`<header class="sign">
+    ${r.category?`<p class="cat">${esc(r.category)}</p>`:''}
+    <h1 class="rtitle" id="v-rtitle" tabindex="-1">${esc(r.title)}</h1>
+    ${times.length||r.yield?`<div class="facts">${times.map(t=>`<span class="fact">${icon('clock')}${esc(t)}</span>`).join('')}${r.yield?'<span class="fact" id="v-yield"></span>':''}</div>`:''}
+  </header>
+  ${ings.length?`<section class="sec"><h2>Zutaten</h2>${scalable?`<div class="seg" role="group" aria-label="Mengen umrechnen"><button type="button" data-f="0.5" aria-label="Halbe Menge">½×</button><button type="button" data-f="1" aria-label="Originalmenge">1×</button><button type="button" data-f="2" aria-label="Doppelte Menge">2×</button><input id="v-fx" type="text" inputmode="decimal" placeholder="Faktor" aria-label="Eigener Faktor, zum Beispiel 1,5" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done"></div>`:''}<div id="v-ing"></div></section>`:''}
+  ${steps.length?'<section class="sec steps"><h2>Zubereitung</h2><div id="v-steps"></div></section>':''}
+  ${r.note?`<aside class="note"><h2>Hinweis</h2><p>${esc(r.note).replace(/\n/g,'<br>')}</p></aside>`:''}
+  ${srcHTML(r)}`;
+  navT.textContent=r.title;
+  dFav.setAttribute('aria-pressed',favs.has(r.id));
+  dFav.setAttribute('aria-label',r.title+' als Favorit');
+  const fx=$('v-fx');if(fx&&state.custom)fx.value=fmtDec(state.f);
+  renderAmounts();
+  titleIO.disconnect();titleIO.observe($('v-rtitle'));
+}
+function renderAmounts(){
+  const r=state.cur,f=state.f;if(!r)return;
+  const ing=$('v-ing');
+  if(ing)ing.innerHTML=groupsOf(r.ingredients).map(g=>`${g.group?`<h3 class="grp">${esc(g.group)}</h3>`:''}<ul class="items">${g.items.map(it=>itemHTML(it,f)).join('')}</ul>`).join('');
+  const st=$('v-steps');
+  if(st){let n=0;st.innerHTML=groupsOf(r.steps).map(g=>{const h=`${g.group?`<h3 class="grp">${esc(g.group)}</h3>`:''}<ol style="counter-reset:s ${n}">${g.items.map(s=>`<li>${stepHTML(s,f)}</li>`).join('')}</ol>`;n+=g.items.length;return h}).join('')}
+  const y=$('v-yield');if(y)y.innerHTML=icon('bowl')+esc(scaleYield(r.yield,f));
+  recEl.querySelectorAll('.seg [data-f]').forEach(b=>b.setAttribute('aria-pressed',!state.custom&&Math.abs(+b.dataset.f-f)<1e-9));
+  const fx=$('v-fx');if(fx)fx.classList.toggle('on',state.custom);
+}
+function setFactor(f,custom){
+  state.f=f;state.custom=!!custom;
+  if(state.cur)ss.set(VIEW_KEY,{id:state.cur.id,f,custom:state.custom});
+  renderAmounts();
+}
+
+/* Teilen: Rezept als Text, immer mit Originalmengen */
+function plainStep(t){return String(t??'').replace(/\{([^{}]+)\}/g,(m,x)=>scaleText(x,1)).replace(/\*\*([^*]+)\*\*/g,'$1')}
+function plainItem(it){
+  if(typeof it==='string')it={n:it};
+  const has=it.q!=null&&it.q!=='';
+  const s=has?scaleQty(it.q,it.u,it.n,1):null;
+  const qty=s?s.num+(s.unit?' '+s.unit:''):has?String(it.q)+(it.u?' '+it.u:''):'';
+  const name=s&&s.plural&&it.np?it.np:(it.n||'');
+  return '- '+(it.ca&&qty?'ca. ':'')+(qty?qty+' ':'')+name+(it.x?', '+it.x:'');
+}
+function recipeText(r){
+  const L=[r.title];
+  const meta=[r.category,...[].concat(r.time||[]),r.yield?scaleYield(r.yield,1):''].filter(Boolean);
+  if(meta.length)L.push(meta.join(' | '));
+  const ings=groupsOf(r.ingredients);
+  if(ings.length){L.push('','Zutaten');ings.forEach(g=>{if(g.group)L.push(g.group+':');g.items.forEach(it=>L.push(plainItem(it)))})}
+  const steps=groupsOf(r.steps);
+  if(steps.length){L.push('','Zubereitung');let n=1;steps.forEach(g=>{if(g.group)L.push(g.group+':');g.items.forEach(t=>L.push((n++)+'. '+plainStep(t)))})}
+  if(r.note)L.push('','Hinweis: '+r.note);
+  const src=r.source,o=typeof src==='string'?{label:src}:(src||{});
+  const url=/^https:\/\//i.test(o.url||'')?o.url:'';
+  if(o.label||url)L.push('','Quelle: '+[o.label,url].filter(Boolean).join(' – '));
+  return L.join('\n');
+}
+async function copyText(t){
+  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);return true}}catch(e){}
+  try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,t.length);const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}
+}
+let toastT=0;
+function toast(msg){const t=$('v-toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2000)}
+
+/* Navigation */
+function showDetail(r,animate){
+  const saved=ss.get(VIEW_KEY,null);
+  const same=state.cur&&state.cur.id===r.id&&!detV.hidden;
+  if(!same){
+    const keep=saved&&saved.id===r.id&&!animate;
+    state.f=keep?saved.f:1;state.custom=keep?!!saved.custom:false;
+    if(!keep)ss.set(VIEW_KEY,{id:r.id,f:1,custom:false});
+  }
+  if(!listV.hidden)state.listY=window.scrollY;
+  state.cur=r;state.last=r.id;
+  renderDetail(r);
+  if(same)return;
+  listV.hidden=true;detV.hidden=false;
+  window.scrollTo(0,0);
+  if(animate){detV.classList.remove('in');void detV.offsetWidth;detV.classList.add('in')}
+  const t=$('v-rtitle');if(t)t.focus({preventScroll:true});
+}
+function showList(animate){
+  const wasDetail=!detV.hidden;
+  detV.hidden=true;listV.hidden=false;state.cur=null;
+  renderRows();
+  if(wasDetail){
+    window.scrollTo(0,state.listY);
+    if(animate){rowsEl.classList.remove('pop');void rowsEl.offsetWidth;rowsEl.classList.add('pop')}
+    const a=state.last&&[...rowsEl.querySelectorAll('.rowlink')].find(x=>x.dataset.id===state.last);
+    if(a)a.focus({preventScroll:true});
+  }
+}
+function route(animate){
+  let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch(e){}
+  const r=id&&byId.get(id);
+  if(r)showDetail(r,animate);else showList(animate);
+}
+function goBack(){if(!detV.hidden)location.hash=''}
+
+/* Daten */
+function setData(data){
+  const seen=new Set();
+  recipes=data.filter(r=>r&&r.id&&r.title&&!seen.has(r.id)&&seen.add(r.id))
+    .map(r=>({...r,id:String(r.id),title:String(r.title),_n:norm(r.title),_l:letter(r.title),_t:String([].concat(r.time||[])[0]||'')}))
+    .sort((a,b)=>coll.compare(a.title,b.title));
+  byId=new Map(recipes.map(r=>[r.id,r]));
+  const n=recipes.filter(r=>r.sample).length;
+  sampleEl.hidden=!n;
+  sampleEl.textContent=n?`${n===1?'Ein Beispielrezept':n+' Beispielrezepte'}, bis deine eigenen da sind.`:'';
+  renderChips();
+  if(!detV.hidden&&state.cur&&byId.has(state.cur.id)){state.cur=byId.get(state.cur.id);renderDetail(state.cur)}
+  else route(false);
+}
+async function load(){
+  const cached=ls.get(CACHE_KEY,null);
+  if(Array.isArray(cached)){lastJSON=JSON.stringify(cached);setData(cached)}
+  try{
+    const res=await fetch('recipes.json',{cache:'no-cache'});
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const data=await res.json();
+    if(!Array.isArray(data))throw new Error('Format');
+    const json=JSON.stringify(data);
+    if(json!==lastJSON){lastJSON=json;ls.set(CACHE_KEY,data);setData(data)}
+  }catch(e){
+    if(!Array.isArray(cached))rowsEl.innerHTML=`<div class="empty"><p class="et">Rezepte nicht geladen</p><p>Prüfe die Internetverbindung und versuche es erneut.</p><button class="link" type="button" data-retry>Erneut laden</button></div>`;
+  }
+}
+
+/* Ereignisse */
+const barIO=new IntersectionObserver(es=>{for(const e of es)lbar.classList.toggle('stuck',!e.isIntersecting)});
+barIO.observe(lhead);
+const titleIO=new IntersectionObserver(es=>{for(const e of es)dnav.classList.toggle('stuck',!e.isIntersecting)},{rootMargin:'-56px 0px 0px 0px'});
+chipsEl.addEventListener('click',e=>{
+  const c=e.target.closest('.chip');if(!c)return;
+  if(c.dataset.k==='fav')state.fav=!state.fav;
+  else state.cat=c.dataset.k&&state.cat!==c.dataset.k?c.dataset.k:null;
+  renderChips();renderRows();
+});
+rowsEl.addEventListener('click',e=>{
+  const fb=e.target.closest('.fav');if(fb){toggleFav(fb.dataset.id,fb);return}
+  const a=e.target.closest('.rowlink');if(a){state.listY=window.scrollY;state.last=a.dataset.id;return}
+  if(e.target.closest('[data-reset]'))resetFilters(true);
+  if(e.target.closest('[data-retry]')){rowsEl.innerHTML='<p class="empty">Rezepte werden geladen …</p>';load()}
+});
+qIn.addEventListener('input',()=>{
+  state.q=qIn.value;qX.hidden=!qIn.value;renderRows();
+  const top=lhead.offsetHeight;if(window.scrollY>top)window.scrollTo(0,top);
+});
+qIn.addEventListener('keydown',e=>{if(e.key==='Enter')qIn.blur();if(e.key==='Escape'){qIn.value='';qIn.dispatchEvent(new Event('input'))}});
+qX.addEventListener('click',()=>{qIn.value='';qIn.dispatchEvent(new Event('input'));qIn.focus()});
+$('v-back').addEventListener('click',goBack);
+dFav.addEventListener('click',()=>{if(state.cur)toggleFav(state.cur.id,dFav)});
+$('v-share').addEventListener('click',async()=>{if(!state.cur)return;const ok=await copyText(recipeText(state.cur));toast(ok?'Rezept kopiert':'Kopieren nicht möglich')});
+recEl.addEventListener('click',e=>{
+  const b=e.target.closest('.seg [data-f]');if(!b)return;
+  const fx=$('v-fx');if(fx)fx.value='';
+  setFactor(+b.dataset.f,false);
+});
+recEl.addEventListener('input',e=>{
+  if(e.target.id!=='v-fx')return;
+  const v=parseFactor(e.target.value);
+  if(v)setFactor(v,true);else if(!e.target.value.trim())setFactor(1,false);
+});
+recEl.addEventListener('focusout',e=>{
+  if(e.target.id!=='v-fx')return;
+  if(!parseFactor(e.target.value)){e.target.value='';if(state.custom)setFactor(1,false)}
+});
+recEl.addEventListener('keydown',e=>{if(e.target.id==='v-fx'&&e.key==='Enter')e.target.blur()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!detV.hidden&&e.target.id!=='v-fx')goBack()});
+let sx=null,sy=0;
+detV.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX<28?t.clientX:null;sy=t.clientY},{passive:true});
+detV.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0];if(t.clientX-sx>70&&Math.abs(t.clientY-sy)<60)goBack();sx=null},{passive:true});
+window.addEventListener('hashchange',()=>route(true));
+
+load();
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>

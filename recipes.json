@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "apfel-zimt-kuchen-vom-blech",
+    "title": "Apfel-Zimt-Kuchen vom Blech",
+    "category": "Kuchen/Gebäck",
+    "time": "ca. 40 Min. Backzeit",
+    "yield": {
+      "q": 1,
+      "one": "Blech",
+      "many": "Bleche"
+    },
+    "ingredients": [
+      {
+        "group": "Rührteig",
+        "items": [
+          {
+            "q": 4,
+            "n": "Ei",
+            "np": "Eier"
+          },
+          {
+            "q": 200,
+            "u": "g",
+            "n": "Zucker"
+          },
+          {
+            "q": 1,
+            "u": "Päckchen",
+            "n": "Vanillezucker"
+          },
+          {
+            "q": 250,
+            "u": "ml",
+            "n": "neutrales Öl"
+          },
+          {
+            "q": 300,
+            "u": "ml",
+            "n": "Milch"
+          },
+          {
+            "q": 400,
+            "u": "g",
+            "n": "Mehl"
+          },
+          {
+            "q": 1,
+            "u": "Päckchen",
+            "n": "Backpulver"
+          },
+          {
+            "q": 1,
+            "u": "Prise",
+            "n": "Salz"
+          },
+          {
+            "q": 650,
+            "u": "g",
+            "n": "Äpfel",
+            "x": "gewürfelt"
+          }
+        ]
+      },
+      {
+        "group": "Zimtbutter",
+        "items": [
+          {
+            "q": 75,
+            "u": "g",
+            "n": "Butter",
+            "x": "geschmolzen"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Zimt"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "brauner Zucker"
+          }
+        ]
+      },
+      {
+        "group": "Frosting",
+        "items": [
+          {
+            "q": 150,
+            "u": "g",
+            "n": "Frischkäse"
+          },
+          {
+            "q": 50,
+            "u": "g",
+            "n": "Puderzucker"
+          },
+          {
+            "n": "Vanilleextrakt oder etwas Zimt",
+            "x": "optional"
+          }
+        ]
+      },
+      {
+        "group": "Zum Dekorieren",
+        "items": [
+          {
+            "n": "Äpfel und Walnüsse"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Backofen auf **200 °C Ober-/Unterhitze** vorheizen.",
+      "Alle Zutaten für den Rührteig verrühren und auf ein Backblech geben. Die gewürfelten Äpfel unterheben.",
+      "Butter, Zimt und braunen Zucker verrühren, auf dem Teig verteilen und mit einer Gabel einmal durch den Teig swirlen.",
+      "**Ca. 40 Min.** backen, Stäbchenprobe machen.",
+      "Frischkäse und Puderzucker (optional mit Vanille oder Zimt) zum Frosting verrühren.",
+      "Frosting auf dem **lauwarmen** Kuchen verteilen, mit Äpfeln und Walnüssen dekorieren."
+    ],
+    "source": "Screenshot"
+  },
+  {
+    "id": "bauerntopf",
+    "title": "Bauerntopf",
+    "category": "Suppe/Eintopf",
+    "time": "45 Min.",
+    "yield": {
+      "q": 5,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 800,
+        "u": "g",
+        "n": "Kartoffeln"
+      },
+      {
+        "q": 300,
+        "u": "g",
+        "n": "Möhren"
+      },
+      {
+        "q": 1,
+        "n": "Paprikaschote",
+        "np": "Paprikaschoten"
+      },
+      {
+        "q": 1,
+        "n": "Zwiebel",
+        "np": "Zwiebeln"
+      },
+      {
+        "q": 1,
+        "n": "Knoblauchzehe",
+        "np": "Knoblauchzehen"
+      },
+      {
+        "q": 1,
+        "u": "EL",
+        "n": "Öl"
+      },
+      {
+        "q": 500,
+        "u": "g",
+        "n": "Hackfleisch"
+      },
+      {
+        "q": 2,
+        "u": "EL",
+        "n": "Tomatenmark"
+      },
+      {
+        "q": 1,
+        "u": "EL",
+        "n": "Paprikapulver",
+        "x": "edelsüß"
+      },
+      {
+        "q": 1,
+        "u": "EL",
+        "n": "Majoran"
+      },
+      {
+        "q": 500,
+        "u": "ml",
+        "n": "Gemüsebrühe"
+      },
+      {
+        "q": 400,
+        "u": "g",
+        "n": "gehackte Tomaten (Dose)"
+      },
+      {
+        "q": 150,
+        "u": "g",
+        "n": "Erbsen"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Salz"
+      },
+      {
+        "q": 1,
+        "u": "Prise",
+        "n": "Pfeffer"
+      },
+      {
+        "q": 100,
+        "u": "g",
+        "n": "Crème fraîche zum Servieren",
+        "x": "optional"
+      }
+    ],
+    "steps": [
+      "Kartoffeln, Möhren, Zwiebel, Paprika und Knoblauch schälen bzw. putzen und würfeln.",
+      "Zwiebel in Öl andünsten. Hackfleisch und Knoblauch zugeben und durchbraten.",
+      "Möhren und Paprika zugeben und **ca. 5 Min.** mitbraten.",
+      "Paprikapulver, Majoran und Tomatenmark einrühren und kurz anrösten.",
+      "Brühe, Tomaten und Kartoffeln zugeben und **15 Min.** kochen.",
+      "Erbsen zugeben und **5 Min.** mitkochen. Mit Salz und Pfeffer abschmecken, nach Belieben mit Crème fraîche servieren."
+    ],
+    "note": "Festkochende Kartoffeln behalten besser ihre Form. Zu dünnen Eintopf mit etwas angerührter Speisestärke oder einer zerdrückten Kartoffel binden.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "bolognesesauce",
+    "title": "Bolognesesauce",
+    "category": "Sauce/Dip",
+    "ingredients": [
+      {
+        "q": 150,
+        "u": "g",
+        "n": "Möhren",
+        "x": "in Stücken"
+      },
+      {
+        "q": 150,
+        "u": "g",
+        "n": "Knollensellerie",
+        "x": "in Stücken"
+      },
+      {
+        "q": 1,
+        "n": "kleine Zwiebel",
+        "np": "kleine Zwiebeln",
+        "x": "halbiert"
+      },
+      {
+        "q": 1,
+        "n": "Knoblauchzehe",
+        "np": "Knoblauchzehen"
+      },
+      {
+        "q": 40,
+        "u": "g",
+        "n": "Olivenöl"
+      },
+      {
+        "q": 500,
+        "u": "g",
+        "n": "Hackfleisch",
+        "x": "gemischt, grob zerzupft"
+      },
+      {
+        "q": 150,
+        "u": "g",
+        "n": "Rotwein",
+        "x": "trocken"
+      },
+      {
+        "q": 1,
+        "u": "Dose",
+        "n": "stückige Tomaten (400 g)"
+      },
+      {
+        "q": 100,
+        "u": "g",
+        "n": "Tomatenmark"
+      },
+      {
+        "q": 1.75,
+        "u": "TL",
+        "n": "Salz"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Pfeffer"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Zucker"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Basilikum",
+        "x": "getrocknet"
+      },
+      {
+        "q": 2,
+        "n": "Lorbeerblatt",
+        "np": "Lorbeerblätter",
+        "x": "getrocknet"
+      }
+    ],
+    "steps": [
+      "Möhren, Sellerie, Zwiebel, Knoblauch und Öl in den Mixtopf geben, **6 Sek./Stufe 5** zerkleinern und mit dem Spatel nach unten schieben.",
+      "**5 Min./120 °C/Stufe 2** dünsten.",
+      "Hackfleisch zugeben, mit dem Spatel vorsichtig unterheben und **6 Min./120 °C/Linkslauf/Sanftrührstufe** dünsten.",
+      "Wein, Tomaten, Tomatenmark, Salz, Pfeffer, Zucker, Basilikum und Lorbeerblätter zugeben und mit dem Spatel einmal vermischen.",
+      "Gareinsatz statt Messbecher als Spritzschutz auf den Deckel stellen und **12 Min./100 °C/Linkslauf/Sanftrührstufe** garen.",
+      "Mit dem Spatel durchrühren und größere Hackfleischstücke zerkleinern (Garprobe machen).",
+      "Abschmecken, Lorbeerblätter entfernen und z. B. mit Penne oder Spaghetti servieren."
+    ],
+    "source": "Screenshot"
+  },
+  {
+    "id": "cannelloni-in-pikanter-tomatensauce",
+    "title": "Cannelloni in pikanter Tomatensauce",
+    "category": "Hauptgericht",
+    "ingredients": [
+      {
+        "group": "Tomatensauce",
+        "items": [
+          {
+            "q": 1,
+            "u": "kg",
+            "n": "Tomaten"
+          },
+          {
+            "q": 1,
+            "n": "mittelgroße Zwiebel",
+            "np": "mittelgroße Zwiebeln"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Olivenöl"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Tomatenmark",
+            "x": "schwach gehäuft"
+          },
+          {
+            "n": "Salz, Pfeffer"
+          },
+          {
+            "n": "Oregano",
+            "x": "gerebelt"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "gehackte Petersilie"
+          }
+        ]
+      },
+      {
+        "group": "Füllung",
+        "items": [
+          {
+            "q": 1,
+            "n": "Brötchen",
+            "np": "Brötchen"
+          },
+          {
+            "q": 2,
+            "n": "mittelgroße Zwiebel",
+            "np": "mittelgroße Zwiebeln"
+          },
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Hackfleisch (halb Rind, halb Schwein)"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "gehackte Petersilie"
+          },
+          {
+            "n": "Salz, Pfeffer"
+          }
+        ]
+      },
+      {
+        "group": "Außerdem",
+        "items": [
+          {
+            "q": 16,
+            "n": "rohe Cannelloni",
+            "np": "rohe Cannelloni"
+          },
+          {
+            "q": 20,
+            "u": "g",
+            "n": "Butter"
+          },
+          {
+            "q": 50,
+            "u": "g",
+            "n": "geriebener Gouda"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Tomaten kurz in kochendes Wasser legen (nicht kochen lassen), kalt abschrecken und häuten. Stielansätze herausschneiden, Tomaten würfeln.",
+      "Zwiebel abziehen, fein würfeln und in erhitztem Olivenöl hellgelb dünsten.",
+      "Tomatenwürfel und Tomatenmark zugeben, aufkochen und kurz kochen lassen. Mit Salz, Pfeffer und Oregano würzen, Petersilie unterrühren.",
+      "Für die Füllung das Brötchen in kaltem Wasser einweichen. Zwiebeln abziehen und fein würfeln.",
+      "Hackfleisch mit dem gut ausgedrückten Brötchen, Zwiebeln und Petersilie vermengen, mit Salz und Pfeffer abschmecken.",
+      "Fleischmasse in einen Spritzbeutel füllen und in die Cannelloni spritzen.",
+      "Etwas Tomatensauce in eine gefettete flache Auflaufform geben, Cannelloni nebeneinander hineinlegen und restliche Sauce darüber verteilen.",
+      "Butter in Flöckchen daraufsetzen und mit Gouda bestreuen.",
+      "Im vorgeheizten Backofen bei **200–225 °C** (Gas: **Stufe 3–4**) **ca. 35 Min.** backen."
+    ],
+    "source": "Kochbuch"
+  },
+  {
+    "id": "crepes",
+    "title": "Crêpes",
+    "category": "Dessert",
+    "time": "75 Min.",
+    "yield": {
+      "q": 10,
+      "one": "Stück",
+      "many": "Stück"
+    },
+    "ingredients": [
+      {
+        "q": 50,
+        "u": "g",
+        "n": "Butter",
+        "x": "plus etwas für die Pfanne"
+      },
+      {
+        "q": 600,
+        "u": "g",
+        "n": "Milch"
+      },
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Mehl"
+      },
+      {
+        "q": 4,
+        "n": "Ei",
+        "np": "Eier"
+      },
+      {
+        "q": 1,
+        "u": "Prise",
+        "n": "Salz"
+      }
+    ],
+    "steps": [
+      "Butter in den Mixtopf geben und **2 Min./70 °C/Stufe 2** schmelzen.",
+      "Milch, Mehl, Eier und Salz zugeben und **20 Sek./Stufe 4** verrühren. Der Teig soll die Konsistenz von flüssiger Sahne haben – ist er zu dick, etwas Milch zugeben.",
+      "Teig mindestens **30 Min.** quellen lassen.",
+      "Beschichtete Pfanne (Ø 22 cm) leicht mit Butter einfetten und bei **mittlerer Hitze** erwärmen.",
+      "Eine kleine Schöpfkelle Teig hineingießen und die Pfanne schwenken, bis der Boden ganz bedeckt ist.",
+      "**2–3 Min.** backen, bis der Rand goldgelb ist. Wenden und weitere **1 Min.** backen.",
+      "Auf einen Teller geben und unter einem Geschirrtuch warm halten. Restlichen Teig genauso verarbeiten. Warm servieren."
+    ],
+    "source": "Screenshot"
+  },
+  {
+    "id": "gemueselasagne",
+    "title": "Gemüselasagne",
+    "category": "Hauptgericht",
+    "time": "70 Min.",
+    "yield": {
+      "q": 5,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "group": "Gemüseschicht",
+        "items": [
+          {
+            "q": 300,
+            "u": "g",
+            "n": "Zucchini"
+          },
+          {
+            "q": 150,
+            "u": "g",
+            "n": "Möhren"
+          },
+          {
+            "q": 200,
+            "u": "g",
+            "n": "Kohlrabi"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Olivenöl"
+          },
+          {
+            "q": 200,
+            "u": "g",
+            "n": "Schmand"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Gemüsebrühpulver"
+          },
+          {
+            "q": 50,
+            "u": "ml",
+            "n": "Milch"
+          }
+        ]
+      },
+      {
+        "group": "Tomatensauce",
+        "items": [
+          {
+            "q": 1,
+            "n": "Zwiebel",
+            "np": "Zwiebeln"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Tomatenmark"
+          },
+          {
+            "q": 600,
+            "u": "g",
+            "n": "gehackte Tomaten"
+          },
+          {
+            "q": 2,
+            "u": "TL",
+            "n": "Gemüsebrühpulver"
+          }
+        ]
+      },
+      {
+        "group": "Außerdem",
+        "items": [
+          {
+            "q": 9,
+            "n": "Lasagneplatte",
+            "np": "Lasagneplatten"
+          },
+          {
+            "q": 200,
+            "u": "g",
+            "n": "geriebener Gouda"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Zucchini (Schälen optional), Möhren und Kohlrabi schälen und würfeln.",
+      "Gemüse in Olivenöl in der Pfanne andünsten. Schmand und Brühpulver unterrühren, Hitze ausschalten.",
+      "Zwiebel in Olivenöl in einem kleinen Topf glasig dünsten. Tomatenmark einrühren, Tomaten zugeben und kurz aufkochen.",
+      "Sauce mit Brühpulver würzen und fein pürieren.",
+      "Hälfte der Gemüsemasse in eine Auflaufform geben und einen kleinen Schluck Milch dazugießen.",
+      "Darauf Lasagneplatten, Tomatensauce, restliche Gemüsemasse, nochmals Platten und zum Schluss Tomatensauce schichten.",
+      "Gouda darüberstreuen und bei **200 °C Ober-/Unterhitze 30 Min.** backen."
+    ],
+    "note": "Eine Form von ca. 26 × 20 cm reicht. Gemüse und Sauce kräftig würzen.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "gnocchi-pfanne-tomate-mozzarella",
+    "title": "Gnocchi-Pfanne Tomate-Mozzarella",
+    "category": "Hauptgericht",
+    "time": "15 Min.",
+    "yield": {
+      "q": 3,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 1,
+        "n": "Zwiebel",
+        "np": "Zwiebeln"
+      },
+      {
+        "q": 1,
+        "n": "Knoblauchzehe",
+        "np": "Knoblauchzehen"
+      },
+      {
+        "q": 2,
+        "u": "EL",
+        "n": "Olivenöl"
+      },
+      {
+        "q": 600,
+        "u": "g",
+        "n": "Gnocchi (aus dem Kühlregal)"
+      },
+      {
+        "q": 2,
+        "u": "EL",
+        "n": "Tomatenmark"
+      },
+      {
+        "q": 200,
+        "u": "g",
+        "n": "Mini-Tomaten"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Gemüsebrühpulver"
+      },
+      {
+        "q": 200,
+        "u": "ml",
+        "n": "Sahne"
+      },
+      {
+        "q": 125,
+        "u": "g",
+        "n": "Mozzarella"
+      },
+      {
+        "n": "Basilikum"
+      }
+    ],
+    "steps": [
+      "Zwiebel und Knoblauch schälen, klein würfeln und in Olivenöl in der Pfanne anschwitzen.",
+      "Gnocchi zugeben und kurz mitrösten.",
+      "Tomaten halbieren. Mit Tomatenmark, Brühpulver und Sahne unterrühren und **ca. 5 Min.** köcheln lassen.",
+      "Mozzarella in kleine Stücke schneiden, Basilikum hacken und beides auf der Pfanne verteilen."
+    ],
+    "note": "Kühlregal-Gnocchi müssen nicht vorgekocht werden, Gnocchi aus dem Nudelregal einige Minuten vorkochen.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "hackbaellchen-mit-tomatensauce",
+    "title": "Hackbällchen mit Tomatensauce",
+    "category": "Hauptgericht",
+    "time": "40 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "group": "Hackbällchen",
+        "items": [
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Hackfleisch"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Salz"
+          },
+          {
+            "q": 1,
+            "n": "Knoblauchzehe",
+            "np": "Knoblauchzehen"
+          },
+          {
+            "q": 1,
+            "n": "Zwiebel",
+            "np": "Zwiebeln"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Petersilie",
+            "x": "gehackt"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Haferflocken"
+          },
+          {
+            "q": 1,
+            "n": "Ei",
+            "np": "Eier"
+          }
+        ]
+      },
+      {
+        "group": "Tomatensauce",
+        "items": [
+          {
+            "q": 1,
+            "n": "Knoblauchzehe",
+            "np": "Knoblauchzehen"
+          },
+          {
+            "q": 0.5,
+            "n": "Zwiebel",
+            "np": "Zwiebeln"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Olivenöl"
+          },
+          {
+            "q": 500,
+            "u": "g",
+            "n": "passierte Tomaten"
+          },
+          {
+            "q": 100,
+            "u": "g",
+            "n": "Möhren"
+          },
+          {
+            "q": 100,
+            "u": "g",
+            "n": "Zucchini"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Tomatenmark"
+          },
+          {
+            "q": 0.5,
+            "u": "TL",
+            "n": "Oregano"
+          },
+          {
+            "n": "Salz und Pfeffer"
+          },
+          {
+            "n": "Nach Belieben geriebener Käse zum Überbacken"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Zwiebel fein hacken, Knoblauch pressen. Mit Hackfleisch, Salz, Petersilie, Haferflocken und Ei gut verkneten.",
+      "Etwa {25} Bällchen (je ca. 30 g) formen und in eine Auflaufform legen.",
+      "Für die Sauce Zwiebel, Knoblauch, Möhre und Zucchini klein würfeln.",
+      "Zwiebel und Möhre in Olivenöl bei **mittlerer Hitze ca. 5 Min.** anbraten. Zucchini und Knoblauch zugeben und **ca. 5 Min.** mitdünsten.",
+      "Tomatenmark einrühren, passierte Tomaten angießen und **ca. 5 Min.** kochen.",
+      "Fein pürieren und mit Oregano, Salz und Pfeffer abschmecken.",
+      "Sauce über die Bällchen gießen, nach Wunsch mit Käse bestreuen.",
+      "Bei **200 °C Ober-/Unterhitze ca. 20–25 Min.** backen; größere Bällchen brauchen länger."
+    ],
+    "note": "Die Bällchen sind gar, wenn sie gebräunt sind und Fleischsaft austritt. Statt Haferflocken gehen auch Speisestärke oder Mehl.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "haehnchen-suess-sauer",
+    "title": "Hähnchen süß-sauer",
+    "category": "Hauptgericht",
+    "time": "25 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "group": "Hähnchen und Gemüse",
+        "items": [
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Hähnchenbrust"
+          },
+          {
+            "q": 1,
+            "n": "Paprika (am besten rot)"
+          },
+          {
+            "q": 1,
+            "n": "Zwiebel",
+            "np": "Zwiebeln"
+          },
+          {
+            "q": 1,
+            "n": "Möhre",
+            "np": "Möhren"
+          },
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Ananas (gern aus der Dose)"
+          },
+          {
+            "q": 1,
+            "n": "Ei",
+            "np": "Eier"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Salz"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Speisestärke"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Kokosöl"
+          }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          {
+            "q": 4,
+            "u": "EL",
+            "n": "Apfelessig"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "helle Sojasauce"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Salz"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Tomatenmark"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Rapsöl"
+          },
+          {
+            "q": 4,
+            "u": "EL",
+            "n": "Ananassaft"
+          }
+        ]
+      },
+      {
+        "group": "Zum Bestreuen",
+        "items": [
+          {
+            "n": "Sesam"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Saucenzutaten verrühren und beiseitestellen.",
+      "Paprika, Möhre und Zwiebel schälen und in Stücke schneiden. Fleisch würfeln.",
+      "Ei mit {1 TL} Salz verquirlen und die Stärke einrühren.",
+      "Fleischwürfel darin wenden, im Kokosöl anbraten und herausnehmen.",
+      "Gemüse und Zwiebel in der Pfanne anbraten, dann Ananas und Fleisch zugeben.",
+      "Sauce unterrühren und kurz aufkochen, bei Bedarf mit etwas Wasser verdünnen.",
+      "Mit Sesam bestreuen und mit Reis servieren."
+    ],
+    "note": "Statt Ananas gehen auch Pfirsich oder Mango.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "kaiserschmarrn",
+    "title": "Kaiserschmarrn",
+    "category": "Dessert",
+    "time": "20 Min.",
+    "yield": {
+      "q": 3,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 300,
+        "u": "ml",
+        "n": "Milch"
+      },
+      {
+        "q": 75,
+        "u": "ml",
+        "n": "Mineralwasser",
+        "x": "sprudelnd"
+      },
+      {
+        "q": 125,
+        "u": "g",
+        "n": "Weizenmehl"
+      },
+      {
+        "q": 4,
+        "n": "Ei",
+        "np": "Eier"
+      },
+      {
+        "q": 30,
+        "u": "g",
+        "n": "Zucker"
+      },
+      {
+        "q": 1,
+        "u": "Päckchen",
+        "n": "Vanillezucker"
+      },
+      {
+        "q": 1,
+        "u": "Prise",
+        "n": "Salz"
+      },
+      {
+        "q": 2,
+        "u": "EL",
+        "n": "Butter für die Pfanne"
+      },
+      {
+        "q": 2,
+        "u": "EL",
+        "n": "Rosinen",
+        "x": "optional"
+      }
+    ],
+    "steps": [
+      "Rosinen (falls verwendet) **ca. 30 Min.** in Wasser oder Apfelsaft einweichen.",
+      "Eier trennen. Mehl, Milch, Mineralwasser, Eigelb, Zucker, Vanillezucker und Salz zu einem Teig verrühren.",
+      "Eiweiß steif schlagen und mit den abgegossenen Rosinen vorsichtig unterheben.",
+      "Butter in der Pfanne bei **mittlerer Hitze** erhitzen, die Hälfte des Teigs hineingeben und stocken lassen.",
+      "Wenden, kurz weiterbacken, mit dem Kochlöffel in größere Stücke zerteilen und knusprig braten. Restlichen Teig genauso verarbeiten.",
+      "Mit Puderzucker oder Apfelmus servieren."
+    ],
+    "note": "Eischnee nur schlagen, bis er in der umgedrehten Schüssel hält, und mit dem Teigschaber unterheben. Hitze mittel halten, sonst wird der Teig unten schwarz.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "koettbullar",
+    "title": "Köttbullar",
+    "category": "Hauptgericht",
+    "time": "30 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "group": "Hackbällchen",
+        "items": [
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Hackfleisch"
+          },
+          {
+            "q": 1,
+            "n": "Zwiebel",
+            "np": "Zwiebeln"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Butter"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Semmelbrösel"
+          },
+          {
+            "q": 1,
+            "n": "Ei",
+            "np": "Eier"
+          },
+          {
+            "q": 100,
+            "u": "ml",
+            "n": "Sahne"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Salz"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Öl"
+          }
+        ]
+      },
+      {
+        "group": "Rahmsauce",
+        "items": [
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Weizenmehl"
+          },
+          {
+            "q": 200,
+            "u": "ml",
+            "n": "Sahne"
+          },
+          {
+            "q": 300,
+            "u": "ml",
+            "n": "Brühe (oder Fleischfond)"
+          },
+          {
+            "q": 2,
+            "u": "TL",
+            "n": "Sojasauce"
+          },
+          {
+            "n": "Salz und Pfeffer"
+          }
+        ]
+      },
+      {
+        "group": "Außerdem",
+        "items": [
+          {
+            "n": "Preiselbeermarmelade"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Zwiebel fein würfeln und in {1 EL} Butter glasig dünsten.",
+      "Semmelbrösel in der Sahne einweichen. Mit Hackfleisch, Zwiebeln, Ei und Salz gut verkneten.",
+      "Mit feuchten Händen aus je 1 EL Masse kleine Bällchen formen.",
+      "Öl und restliche Butter in der Pfanne erhitzen und die Bällchen bei **mittlerer Hitze** rundum goldbraun braten. Herausnehmen und warm halten, z. B. im Ofen bei **100 °C Ober-/Unterhitze**.",
+      "Mehl in den Bratensatz rühren und kurz anschwitzen, bis es leicht dunkler wird.",
+      "Brühe und Sahne zugeben, gut verrühren und mit Sojasauce, Salz und Pfeffer abschmecken.",
+      "Bällchen in die Sauce geben und **ca. 10 Min.** ziehen lassen. Mit Preiselbeeren servieren."
+    ],
+    "note": "Zerfallen die Bällchen beim Wenden, vor dem Braten kurz kalt stellen. Zu dünne Sauce mit etwas Speisestärke binden.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "kuerbislasagne",
+    "title": "Kürbislasagne",
+    "category": "Hauptgericht",
+    "time": "75 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 1,
+        "n": "Zwiebel",
+        "np": "Zwiebeln"
+      },
+      {
+        "q": 450,
+        "u": "g",
+        "n": "Hokkaido-Kürbis"
+      },
+      {
+        "q": 2,
+        "u": "TL",
+        "n": "Kokosöl"
+      },
+      {
+        "q": 800,
+        "u": "g",
+        "n": "gehackte Tomaten"
+      },
+      {
+        "q": 3,
+        "u": "TL",
+        "n": "Gemüsebrühpulver"
+      },
+      {
+        "q": 0.5,
+        "u": "TL",
+        "n": "Zucker"
+      },
+      {
+        "q": 300,
+        "u": "g",
+        "n": "Frischkäse (pur)"
+      },
+      {
+        "n": "Petersilie"
+      },
+      {
+        "q": 12,
+        "n": "Lasagneplatte",
+        "np": "Lasagneplatten"
+      },
+      {
+        "q": 150,
+        "u": "g",
+        "n": "geriebener Käse"
+      }
+    ],
+    "steps": [
+      "Zwiebel würfeln. Kürbis waschen und mit Schale grob raspeln.",
+      "Zwiebel und Kürbis in Kokosöl in einer großen Pfanne bei **mittlerer Hitze ca. 5 Min.** anbraten.",
+      "Tomaten, Zucker und Brühpulver zugeben und zugedeckt **ca. 5 Min.** schwach köcheln lassen.",
+      "Backofen auf **200 °C Ober-/Unterhitze** vorheizen.",
+      "Petersilie hacken, mit dem Frischkäse unterrühren und die Sauce kurz aufkochen.",
+      "In einer Auflaufform abwechselnd Sauce und Lasagneplatten schichten; erste und letzte Schicht ist Sauce.",
+      "Mit Käse bestreuen und **30 Min.** backen."
+    ],
+    "note": "Statt Hokkaido geht auch Butternutkürbis. Der Kürbis lässt sich leichter schneiden, wenn er vorher 10 Min. im heißen Ofen vorgart.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "lasagnesuppe",
+    "title": "Lasagnesuppe",
+    "category": "Suppe/Eintopf",
+    "time": "25 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "group": "Suppe",
+        "items": [
+          {
+            "q": 400,
+            "u": "g",
+            "n": "Hackfleisch"
+          },
+          {
+            "q": 1,
+            "n": "Zwiebel",
+            "np": "Zwiebeln"
+          },
+          {
+            "q": 2,
+            "n": "Knoblauchzehe",
+            "np": "Knoblauchzehen"
+          },
+          {
+            "q": 1,
+            "u": "EL",
+            "n": "Olivenöl"
+          },
+          {
+            "q": 4,
+            "u": "EL",
+            "n": "Tomatenmark"
+          },
+          {
+            "q": 1,
+            "u": "l",
+            "n": "Gemüsebrühe"
+          },
+          {
+            "q": 800,
+            "u": "g",
+            "n": "gehackte Tomaten"
+          },
+          {
+            "q": 300,
+            "u": "g",
+            "n": "Lasagneplatten"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Oregano (oder Thymian)"
+          },
+          {
+            "n": "Salz und Pfeffer"
+          }
+        ]
+      },
+      {
+        "group": "Topping",
+        "items": [
+          {
+            "q": 100,
+            "u": "g",
+            "n": "Crème fraîche"
+          },
+          {
+            "q": 100,
+            "u": "g",
+            "n": "geriebener Käse"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Zwiebel und Knoblauch würfeln. Zwiebel in Olivenöl andünsten, Knoblauch kurz mitdünsten.",
+      "Hackfleisch zugeben und krümelig anbraten. Salzen und Tomatenmark einrühren.",
+      "Brühe und Tomaten angießen, mit Salz, Pfeffer und Oregano würzen und zugedeckt **ca. 5 Min.** köcheln lassen.",
+      "Lasagneplatten in kleine Stücke brechen, sofort unterrühren und **ca. 10 Min.** weiterköcheln; dabei oft umrühren.",
+      "In tiefen Tellern mit Käse und einem Klecks Crème fraîche servieren."
+    ],
+    "note": "Mit Deckel kochen, damit genug Flüssigkeit bleibt; wird es zu dick, etwas Brühe nachgießen.",
+    "source": {
+      "label": "familienkost.de",
+      "url": "https://www.familienkost.de/rezept_lasagnesuppe.html"
+    }
+  },
+  {
+    "id": "mailaender-topf",
+    "title": "Mailänder Topf",
+    "category": "Hauptgericht",
+    "ingredients": [
+      {
+        "q": [
+          400,
+          500
+        ],
+        "u": "g",
+        "n": "Rindfleisch (Gulasch)"
+      },
+      {
+        "n": "Wasser"
+      },
+      {
+        "n": "Salz"
+      },
+      {
+        "n": "Suppengemüse",
+        "x": "getrocknet"
+      },
+      {
+        "q": 1,
+        "u": "Packung",
+        "n": "pürierte Tomaten"
+      },
+      {
+        "n": "Ketchup"
+      },
+      {
+        "n": "Pizzagewürz"
+      },
+      {
+        "n": "Zucker"
+      },
+      {
+        "q": 0.75,
+        "u": "Packung",
+        "n": "Hörnchennudeln (die dickeren)",
+        "ca": true
+      }
+    ],
+    "steps": [
+      "Rindfleisch mit Wasser, Salz und Suppengemüse im Schnellkochtopf **ca. 40 Min.** gar kochen.",
+      "Pürierte Tomaten dazugeben, die Packung **1–2-mal** mit Wasser füllen und ebenfalls dazugeben.",
+      "Mit Ketchup, Pizzagewürz und Zucker aufkochen und abschmecken.",
+      "Hörnchennudeln dazugeben und darin kochen, bis sie **bissfest** sind."
+    ]
+  },
+  {
+    "id": "nudel-schinken-gratin",
+    "title": "Nudel-Schinken-Gratin",
+    "category": "Hauptgericht",
+    "time": "35 Min.",
+    "yield": {
+      "q": 5,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 300,
+        "u": "g",
+        "n": "Nudeln"
+      },
+      {
+        "q": 100,
+        "u": "g",
+        "n": "Erbsen (TK)"
+      },
+      {
+        "q": 200,
+        "u": "g",
+        "n": "Kochschinken"
+      },
+      {
+        "q": 0.5,
+        "n": "Zwiebel",
+        "np": "Zwiebeln"
+      },
+      {
+        "q": 1,
+        "u": "EL",
+        "n": "Butter"
+      },
+      {
+        "q": 1,
+        "u": "EL",
+        "n": "Weizenmehl"
+      },
+      {
+        "q": 200,
+        "u": "ml",
+        "n": "Kochsahne (oder Sahne)"
+      },
+      {
+        "q": 500,
+        "u": "ml",
+        "n": "Milch"
+      },
+      {
+        "q": 2,
+        "n": "Eigelb"
+      },
+      {
+        "q": 35,
+        "u": "g",
+        "n": "Parmesan",
+        "x": "gerieben"
+      },
+      {
+        "q": 200,
+        "u": "g",
+        "n": "geriebener Käse"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Salz"
+      },
+      {
+        "n": "Pfeffer"
+      },
+      {
+        "n": "Muskat",
+        "x": "gerieben"
+      },
+      {
+        "n": "Petersilie",
+        "x": "gehackt"
+      }
+    ],
+    "steps": [
+      "Nudeln in Salzwasser al dente kochen, Erbsen in den letzten **3 Min.** mitkochen. Abgießen und in eine Auflaufform geben.",
+      "Zwiebel und Schinken würfeln und in der Butter anbraten. Mehl darüberstäuben und unterrühren.",
+      "Sahne und Milch angießen, kurz aufkochen und vom Herd nehmen.",
+      "Eigelb und Parmesan unterrühren, mit Salz, Pfeffer und Muskat würzen.",
+      "Backofen auf **200 °C Ober-/Unterhitze** vorheizen.",
+      "Sauce über Nudeln und Erbsen gießen und gut vermengen. Mit Käse bestreuen und **20 Min.** backen."
+    ],
+    "note": "Gut geeignet sind Tortiglioni, Rigatoni, Penne oder Spirelli. Statt Erbsen passen auch Brokkoli, Möhren, Mais oder Paprika.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "ofenpfannkuchen-vom-blech",
+    "title": "Ofenpfannkuchen vom Blech",
+    "category": "Dessert",
+    "time": "30 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 2,
+        "n": "Ei",
+        "np": "Eier"
+      },
+      {
+        "q": 30,
+        "u": "g",
+        "n": "Butter",
+        "x": "weich, plus etwas für das Blech"
+      },
+      {
+        "q": 2,
+        "u": "Päckchen",
+        "n": "Vanillezucker"
+      },
+      {
+        "q": 1,
+        "u": "Prise",
+        "n": "Salz"
+      },
+      {
+        "q": 600,
+        "u": "ml",
+        "n": "Milch"
+      },
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Dinkelmehl (alternativ Weizenmehl)"
+      }
+    ],
+    "steps": [
+      "Eier mit Butter, Salz und Vanillezucker schaumig rühren.",
+      "Milch und Mehl unterrühren, am besten mit dem Pürierstab.",
+      "Ein hohes Backblech (ca. 46 × 37 cm) dünn mit Butter einfetten und den Teig darauf verteilen.",
+      "Bei **200 °C Ober-/Unterhitze 25 Min.** backen, bis er goldgelb ist."
+    ],
+    "note": "Blech fetten statt Backpapier, sonst klebt der Teig fest. Hügel im Teig sind normal. Ohne Vanillezucker wird er herzhaft, z. B. mit Schinken und Käse.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "pancakes-zuckerfrei",
+    "title": "Pancakes (zuckerfrei)",
+    "category": "Kuchen/Gebäck",
+    "ingredients": [
+      {
+        "q": 2,
+        "n": "reife Banane",
+        "np": "reife Bananen"
+      },
+      {
+        "q": 200,
+        "u": "g",
+        "n": "Dinkelmehl"
+      },
+      {
+        "q": 150,
+        "u": "ml",
+        "n": "Milch oder Pflanzenmilch"
+      },
+      {
+        "q": 1,
+        "n": "Ei",
+        "np": "Eier"
+      },
+      {
+        "q": 2,
+        "u": "TL",
+        "n": "Weinsteinbackpulver"
+      },
+      {
+        "q": 1,
+        "u": "Handvoll",
+        "n": "Heidelbeeren",
+        "x": "geviertelt (optional)"
+      },
+      {
+        "q": 50,
+        "u": "ml",
+        "n": "Rapsöl"
+      },
+      {
+        "n": "Öl zum Bestreichen des Waffeleisens"
+      }
+    ],
+    "note": "Dazu passen griechischer Joghurt und dünne Apfelschnitze.",
+    "source": "Screenshot (Instagram, nooraa_kel)"
+  },
+  {
+    "id": "paprika-sahne-haehnchen",
+    "title": "Paprika-Sahne-Hähnchen",
+    "category": "Hauptgericht",
+    "time": "25 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 600,
+        "u": "g",
+        "n": "Hähnchenbrust"
+      },
+      {
+        "q": 1,
+        "n": "Zwiebel",
+        "np": "Zwiebeln"
+      },
+      {
+        "q": 1,
+        "n": "Knoblauchzehe",
+        "np": "Knoblauchzehen"
+      },
+      {
+        "q": 2,
+        "n": "rote Paprika",
+        "np": "rote Paprika"
+      },
+      {
+        "q": 2,
+        "n": "Tomate",
+        "np": "Tomaten"
+      },
+      {
+        "q": 1,
+        "u": "EL",
+        "n": "Olivenöl"
+      },
+      {
+        "q": 2,
+        "u": "EL",
+        "n": "Tomatenmark"
+      },
+      {
+        "q": 2,
+        "u": "TL",
+        "n": "Speisestärke"
+      },
+      {
+        "q": 200,
+        "u": "ml",
+        "n": "Sahne"
+      },
+      {
+        "q": 300,
+        "u": "ml",
+        "n": "Milch"
+      },
+      {
+        "q": 2,
+        "u": "TL",
+        "n": "Salz"
+      },
+      {
+        "q": 1,
+        "u": "Prise",
+        "n": "Pfeffer"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Paprikapulver"
+      }
+    ],
+    "steps": [
+      "Zwiebel und Knoblauch fein würfeln. Paprika und Tomaten waschen und würfeln. Hähnchen in mundgerechte Stücke schneiden.",
+      "Olivenöl in einer großen Pfanne erhitzen, Zwiebel und Knoblauch goldgelb anbraten.",
+      "Hähnchen zugeben, salzen und **ca. 5 Min.** mitbraten.",
+      "Paprika und Tomaten zugeben und **ca. 3 Min.** mitbraten.",
+      "Tomatenmark und Speisestärke unterrühren. Milch und Sahne angießen, Paprikapulver und Pfeffer einrühren.",
+      "**Ca. 5 Min.** köcheln lassen."
+    ],
+    "note": "Ohne frische Tomaten eine zusätzliche Paprika nehmen. Passt zu Reis, Bandnudeln, Kartoffelbrei oder Spätzle.",
+    "source": "familienkost.de"
+  },
+  {
+    "id": "pizzasuppe",
+    "title": "Pizzasuppe",
+    "category": "Suppe/Eintopf",
+    "time": "45 Min.",
+    "yield": {
+      "q": 6,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "q": 1,
+        "n": "große Paprika",
+        "np": "große Paprika"
+      },
+      {
+        "q": 2,
+        "n": "Zwiebel",
+        "np": "Zwiebeln"
+      },
+      {
+        "q": 1,
+        "u": "Päckchen",
+        "n": "Schinkenwürfel"
+      },
+      {
+        "q": 20,
+        "u": "g",
+        "n": "Olivenöl"
+      },
+      {
+        "q": 500,
+        "u": "g",
+        "n": "passierte Tomaten"
+      },
+      {
+        "q": 1,
+        "u": "Packung",
+        "n": "Tomaten al gusto mit Kräutern"
+      },
+      {
+        "q": 1,
+        "u": "Dose",
+        "n": "Mais"
+      },
+      {
+        "q": 1,
+        "u": "Glas",
+        "n": "Champignons"
+      },
+      {
+        "q": 200,
+        "u": "g",
+        "n": "Sahne"
+      },
+      {
+        "q": 100,
+        "u": "g",
+        "n": "Kräuterschmelzkäse"
+      },
+      {
+        "q": 20,
+        "u": "g",
+        "n": "Tomatenmark"
+      },
+      {
+        "q": 3,
+        "u": "TL",
+        "n": "Gemüsebrühpulver"
+      },
+      {
+        "q": 3,
+        "u": "EL",
+        "n": "Pizzagewürz"
+      },
+      {
+        "q": 2,
+        "u": "TL",
+        "n": "Paprikapulver",
+        "x": "edelsüß"
+      },
+      {
+        "q": 0.5,
+        "u": "TL",
+        "n": "Salz"
+      },
+      {
+        "q": 0.5,
+        "u": "TL",
+        "n": "Pfeffer"
+      },
+      {
+        "q": 50,
+        "u": "g",
+        "n": "Wasser"
+      },
+      {
+        "q": 500,
+        "u": "g",
+        "n": "Hackfleisch"
+      }
+    ],
+    "steps": [
+      "Paprika in Stücke schneiden, Zwiebeln halbieren, beides in den Mixtopf geben und **4 Sek./Stufe 5** zerkleinern.",
+      "Schinkenwürfel und Olivenöl zugeben und **3 Min./120 °C/Linkslauf/Stufe 1** andünsten.",
+      "Passierte Tomaten und Tomaten al gusto zugeben und **8 Min./100 °C/Linkslauf/Stufe 1** garen.",
+      "Alle restlichen Zutaten außer dem Hackfleisch zugeben und **8 Min./100 °C/Linkslauf/Stufe 1** köcheln lassen; Gewürze bei Bedarf mit dem Spatel unterrühren.",
+      "Hackfleisch stückchenweise durch die Deckelöffnung zugeben und **20 Min./100 °C/Linkslauf/Stufe 1** garen."
+    ],
+    "note": "Wassermenge je nach gewünschter Konsistenz anpassen. Ab 95 °C den Gareinsatz statt des Messbechers aufsetzen.",
+    "source": "rezeptwelt.de"
+  },
+  {
+    "id": "prinzregententorte",
+    "title": "Prinzregententorte",
+    "category": "Kuchen/Gebäck",
+    "ingredients": [
+      {
+        "group": "Biskuit",
+        "items": [
+          {
+            "q": 7,
+            "n": "Eigelb"
+          },
+          {
+            "q": 150,
+            "u": "g",
+            "n": "Zucker"
+          },
+          {
+            "q": 1,
+            "u": "Prise",
+            "n": "Salz"
+          },
+          {
+            "q": 7,
+            "n": "Eiweiß"
+          },
+          {
+            "q": 150,
+            "u": "g",
+            "n": "Mehl"
+          }
+        ]
+      },
+      {
+        "group": "Buttercreme",
+        "items": [
+          {
+            "q": 500,
+            "u": "ml",
+            "n": "Milch"
+          },
+          {
+            "q": 1,
+            "u": "Päckchen",
+            "n": "Vanille-Puddingpulver"
+          },
+          {
+            "q": 2,
+            "n": "Eigelb"
+          },
+          {
+            "q": 100,
+            "u": "g",
+            "n": "Zucker"
+          },
+          {
+            "q": 250,
+            "u": "g",
+            "n": "Butter"
+          },
+          {
+            "q": 50,
+            "u": "g",
+            "n": "Kakaopulver"
+          },
+          {
+            "q": 50,
+            "u": "g",
+            "n": "Blockschokolade"
+          }
+        ]
+      },
+      {
+        "group": "Glasur",
+        "items": [
+          {
+            "q": 200,
+            "u": "g",
+            "n": "Schokoladen-Fettglasur"
+          }
+        ]
+      },
+      {
+        "group": "Für das Backblech",
+        "items": [
+          {
+            "n": "Butter und Mehl"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Möglichst 2–3 Backbleche fetten und mit Mehl bestäuben. Backofen auf **220 °C** vorheizen.",
+      "Eigelb mit der Hälfte des Zuckers und dem Salz schaumig rühren.",
+      "Eiweiß mit dem restlichen Zucker steif schlagen und unterheben. Mehl darübersieben und unterziehen.",
+      "Aus der Masse sechs Böden (Ø 26 cm) auf die Bleche streichen und **5–7 Min.** auf der mittleren Schiene backen.",
+      "Milch, Puddingpulver, Eigelb und Zucker zu einem Pudding kochen und unter Rühren abkühlen lassen.",
+      "Butter schaumig rühren und den Pudding löffelweise untermischen.",
+      "Kakao und die im Wasserbad geschmolzene Blockschokolade unter die Creme ziehen.",
+      "Böden mit Creme bestreichen und zusammensetzen. Oberfläche und Rand gleichmäßig mit Creme einstreichen.",
+      "Im Kühlschrank fest werden lassen.",
+      "Glasur im Wasserbad auflösen und die Torte damit überziehen."
+    ],
+    "source": "Zeitschrift"
+  },
+  {
+    "id": "rotweinkuchen",
+    "title": "Rotweinkuchen",
+    "category": "Kuchen/Gebäck",
+    "ingredients": [
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Butter"
+      },
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Zucker"
+      },
+      {
+        "q": 1,
+        "u": "Päckchen",
+        "n": "Vanillezucker"
+      },
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Mehl"
+      },
+      {
+        "q": 4,
+        "n": "Ei",
+        "np": "Eier"
+      },
+      {
+        "q": 3,
+        "u": "EL",
+        "n": "Kakao"
+      },
+      {
+        "q": 2,
+        "u": "TL",
+        "n": "Zimt"
+      },
+      {
+        "q": 125,
+        "u": "ml",
+        "n": "Rotwein"
+      },
+      {
+        "q": 150,
+        "u": "g",
+        "n": "Schokostreusel"
+      },
+      {
+        "q": 1,
+        "u": "Päckchen",
+        "n": "Backpulver"
+      }
+    ],
+    "steps": [
+      "Bei **180 °C 60 Min.** backen."
+    ],
+    "source": "Handschriftlich"
+  },
+  {
+    "id": "skogaholmslimpa-brot",
+    "title": "Skogaholmslimpa Brot",
+    "category": "Brot",
+    "time": "30 Min. Arbeitszeit + Gare über Nacht",
+    "yield": {
+      "q": 2,
+      "one": "Brot",
+      "many": "Brote"
+    },
+    "ingredients": [
+      {
+        "q": 400,
+        "u": "g",
+        "n": "Weizenmehl Type 550"
+      },
+      {
+        "q": 100,
+        "u": "g",
+        "n": "Weizenvollkornmehl"
+      },
+      {
+        "q": 50,
+        "u": "g",
+        "n": "Sauerteig",
+        "x": "optional"
+      },
+      {
+        "q": 50,
+        "u": "g",
+        "n": "Vollmilch"
+      },
+      {
+        "q": 300,
+        "u": "g",
+        "n": "kaltes Wasser"
+      },
+      {
+        "q": 30,
+        "u": "g",
+        "n": "Butter"
+      },
+      {
+        "q": 10,
+        "u": "g",
+        "n": "Salz"
+      },
+      {
+        "q": 5,
+        "u": "g",
+        "n": "Frischhefe"
+      },
+      {
+        "q": 4,
+        "u": "g",
+        "n": "Röstmalz"
+      },
+      {
+        "q": 30,
+        "u": "g",
+        "n": "Zuckerrübensirup"
+      }
+    ],
+    "steps": [
+      "Alle Zutaten in der Küchenmaschine **2–3 Min. auf niedriger**, dann **ca. 15 Min. auf mittlerer Stufe** kneten.",
+      "Zugedeckt **1 Std.** bei Raumtemperatur gehen lassen, dabei einmal dehnen und falten.",
+      "**12–24 Std.** im Kühlschrank ruhen lassen.",
+      "**2–3 Std.** bei Raumtemperatur temperieren, halbieren, rund wirken und zu länglichen Strängen formen.",
+      "In bemehlte, längliche Gärkörbe legen und **1 Std.** gehen lassen.",
+      "Ofen mit Backstein oder Backstahl unten auf **250 °C Ober-/Unterhitze** vorheizen.",
+      "Teiglinge auf Backpapier stürzen, mit Wasser besprühen und einschneiden oder einstechen.",
+      "In den Ofen einschießen und mit Dampf **20 Min. bei 210 °C** backen, dann Dampf ablassen und **30–35 Min.** fertig backen.",
+      "Die heißen Brote mit Wasser besprühen, das gibt Glanz."
+    ],
+    "note": "Fertig, wenn es beim Klopfen auf die Unterseite hohl klingt. Hält 4–6 Tage im Stoffbeutel oder Brotkasten, tiefgekühlt ca. 2 Monate.",
+    "source": {
+      "label": "marcelpaa.com",
+      "url": "https://www.marcelpaa.com/rezepte/skogaholmslimpa-brot/"
+    }
+  },
+  {
+    "id": "waffeln",
+    "title": "Waffeln",
+    "category": "Kuchen/Gebäck",
+    "time": "20 Min.",
+    "yield": {
+      "q": 8,
+      "one": "Stück",
+      "many": "Stück"
+    },
+    "ingredients": [
+      {
+        "q": 120,
+        "u": "g",
+        "n": "Butter",
+        "x": "weich, in Stücken"
+      },
+      {
+        "q": 130,
+        "u": "g",
+        "n": "Zucker"
+      },
+      {
+        "q": 1,
+        "u": "TL",
+        "n": "Vanillezucker",
+        "x": "gehäuft, selbst gemacht"
+      },
+      {
+        "q": 2,
+        "n": "Ei",
+        "np": "Eier"
+      },
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Milch"
+      },
+      {
+        "q": 250,
+        "u": "g",
+        "n": "Mehl"
+      },
+      {
+        "q": 0.5,
+        "u": "TL",
+        "n": "Backpulver",
+        "x": "gestrichen"
+      },
+      {
+        "q": 2,
+        "u": "Prise",
+        "n": "Salz"
+      },
+      {
+        "n": "Puderzucker zum Bestäuben"
+      }
+    ],
+    "steps": [
+      "Waffeleisen vorheizen.",
+      "Butter, Zucker, Vanillezucker und Eier in den Mixtopf geben und **30 Sek./Stufe 5** verrühren.",
+      "Milch, Mehl, Backpulver und Salz zugeben und **10 Sek./Stufe 5** verrühren.",
+      "Teig in eine Schüssel umfüllen und portionsweise im vorgeheizten Waffeleisen backen.",
+      "Nach Belieben mit Puderzucker bestäuben und servieren."
+    ],
+    "source": "Screenshot"
+  },
+  {
+    "id": "wikingertopf",
+    "title": "Wikingertopf",
+    "category": "Suppe/Eintopf",
+    "time": "25 Min.",
+    "yield": {
+      "q": 4,
+      "one": "Portion",
+      "many": "Portionen"
+    },
+    "ingredients": [
+      {
+        "group": "Hackbällchen",
+        "items": [
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Hackfleisch"
+          },
+          {
+            "q": 1,
+            "u": "TL",
+            "n": "Salz"
+          }
+        ]
+      },
+      {
+        "group": "Sauce",
+        "items": [
+          {
+            "q": 600,
+            "u": "g",
+            "n": "Kartoffeln"
+          },
+          {
+            "q": 400,
+            "u": "g",
+            "n": "Möhren"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Öl"
+          },
+          {
+            "q": 2,
+            "u": "EL",
+            "n": "Weizenmehl"
+          },
+          {
+            "q": 1,
+            "u": "l",
+            "n": "Gemüsebrühe"
+          },
+          {
+            "q": 200,
+            "u": "g",
+            "n": "Erbsen"
+          },
+          {
+            "n": "Salz und Pfeffer"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Hackfleisch salzen und kleine Bällchen formen.",
+      "Kartoffeln und Möhren schälen und würfeln. Öl in einem Topf erhitzen und das Gemüse **ca. 5 Min.** anbraten.",
+      "Mehl darüberstreuen, mit Brühe ablöschen und gut verrühren.",
+      "Erbsen zugeben und **ca. 5 Min.** köcheln lassen.",
+      "Rohe Hackbällchen in die Sauce geben und **ca. 6 Min.** mitgaren. Mit Salz und Pfeffer abschmecken."
+    ],
+    "note": "Mit feuchten Händen lassen sich die Bällchen besser formen (ca. 17 Stück à 30 g). Gemüse gleich groß würfeln, damit es gleichmäßig gart.",
+    "source": "familienkost.de"
+  }
+]
