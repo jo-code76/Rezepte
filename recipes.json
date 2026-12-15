@@ -2052,5 +2052,98 @@
     ],
     "note": "Mit feuchten Händen lassen sich die Bällchen besser formen (ca. 17 Stück à 30 g). Gemüse gleich groß würfeln, damit es gleichmäßig gart.",
     "source": "familienkost.de"
+  },
+  {
+    "id": "krapfen",
+    "title": "Krapfen (Berliner) mit Himbeermarmelade",
+    "category": "Kuchen/Gebäck",
+    "yield": {
+      "q": 12,
+      "one": "Stück",
+      "many": "Stück"
+    },
+    "ingredients": [
+      {
+        "group": "Hefeteig",
+        "items": [
+          {
+            "q": 500,
+            "u": "g",
+            "n": "Mehl Type 405"
+          },
+          {
+            "q": 20,
+            "u": "g",
+            "n": "Zucker"
+          },
+          {
+            "q": 1,
+            "u": "Prise",
+            "n": "Salz"
+          },
+          {
+            "q": 30,
+            "u": "g",
+            "n": "frische Hefe"
+          },
+          {
+            "q": 4,
+            "n": "Eigelb"
+          },
+          {
+            "n": "abgeriebene Zitronenschale"
+          },
+          {
+            "q": 50,
+            "u": "g",
+            "n": "Butter",
+            "x": "zerlassen"
+          },
+          {
+            "q": 250,
+            "u": "ml",
+            "n": "lauwarme Milch"
+          }
+        ]
+      },
+      {
+        "group": "Füllung und Frittieren",
+        "items": [
+          {
+            "n": "Himbeermarmelade nach Geschmack"
+          },
+          {
+            "n": "Frittieröl (Sonnenblumen-, Raps- oder Erdnussöl)"
+          },
+          {
+            "n": "etwas Puderzucker"
+          }
+        ]
+      },
+      {
+        "group": "Außerdem",
+        "items": [
+          {
+            "q": 1,
+            "n": "Spritztülle",
+            "np": "Spritztüllen"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      "Alle Teigzutaten in eine große Schüssel geben und **4 Min.** langsam, dann **7 Min.** schnell zu einem glatten Teig kneten.",
+      "Teig in Kugeln von ca. 60 g teilen und auf einer bemehlten Fläche abgedeckt **30 Min.** ruhen lassen.",
+      "Kugeln flach drücken, mit einem leicht aufgelegten Blech etwas abflachen und weitere **15–20 Min.** gehen lassen.",
+      "Öl etwa 3 cm hoch auf **150–160 °C** erhitzen.",
+      "Krapfen mit der Oberseite nach unten ins Öl geben, **3 Min.** mit Deckel frittieren, wenden und **3 Min.** ohne Deckel fertig backen.",
+      "Auf Küchenpapier abtropfen lassen.",
+      "Marmelade leicht erwärmen, mit der Spritztülle in die noch warmen Krapfen füllen und nach Belieben mit Puderzucker bestäuben."
+    ],
+    "note": "Erst nach dem Frittieren füllen, damit die Krapfen nicht aufplatzen. Gefüllte Krapfen abgedeckt lagern, damit sie nicht austrocknen. Das Öl ist heiß genug, wenn sich an einem hineingehaltenen Holzlöffel Bläschen bilden.",
+    "source": {
+      "label": "sonntagsistkaffeezeit.de",
+      "url": "https://www.sonntagsistkaffeezeit.de/krapfen-rezept-faschingskrapfen/"
+    }
   }
 ]
